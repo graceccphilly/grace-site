@@ -1,0 +1,14 @@
+# /ordinationexam: keep it out of search engines, no folder listings.
+Options -Indexes
+DirectoryIndex index.html
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "same-origin"
+</IfModule>
+# Only the grader runs as PHP here.
+<FilesMatch "\.(json|md|txt|zip)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+</FilesMatch>

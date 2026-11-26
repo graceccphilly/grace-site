@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ordination Exam Practice</title>
+<meta name="description" content="Practice the ordination exam: 189 questions in seven sections, graded instantly. Pass each section with 80%.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ordination Exam Practice">
+<meta property="og:description" content="Practice the ordination exam section by section, with instant grading.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#121110">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: steady study hall, church-bulletin plain, encouraging not cute
+   IDEA: a printed church bulletin: black bands, cream paper, yellow highlighter
+   PICTURE: the working exam itself, with a big score card on results
+   COLOUR and TYPE: Black #121110, Yellow #FFC324, Cream #FBF6EC; Anton, Archivo Black, Archivo
+   LAYOUT: one calm column, sticky progress bar, sections as stacked cards */
+:root{color-scheme:light dark;
+  --bg:light-dark(#fbf6ec,#121110);--card:light-dark(#fffdf8,#1e1c19);--ink:light-dark(#121110,#fbf6ec);
+  --soft:light-dark(#4a443d,#d8d0c0);--line:light-dark(#8a7f6e,#8a7f6e);--sun:#ffc324;--on-sun:#121110;
+  --band:#121110;--on-band:#fbf6ec;
+  --err:light-dark(#a3261a,#ffb4a8);--err-bg:light-dark(#fbe9e6,#3a1714);
+  --ok:light-dark(#1d6b33,#8fdca5);--ok-bg:light-dark(#e6f3e8,#122a19);
+  --shadow:light-dark(#121110,#ffc324)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Archivo","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+input,textarea{font:inherit;font-size:max(16px,1rem)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 6px var(--sun);border-radius:4px}
+.top :focus-visible{outline-color:var(--sun);box-shadow:0 0 0 6px var(--band)}
+.skip{position:absolute;left:12px;top:-100px;z-index:50;background:var(--sun);color:var(--on-sun);padding:12px 16px;font-weight:700}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{background:var(--band);color:var(--on-band)}
+.top nav,.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.top nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top a{color:inherit;min-height:48px;display:flex;align-items:center}
+.brand{font:400 21px/1 "Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;text-decoration:none}
+.navlink{font-weight:600;text-underline-offset:4px}
+h1{font:400 clamp(34px,8vw,52px)/1.02 "Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:24px 0 8px;text-wrap:balance}
+h2{font:400 20px/1.2 "Archivo Black","Arial Black",sans-serif;text-transform:uppercase;margin:28px 0 10px}
+h3{margin:0;font-size:17px}
+.lede{color:var(--soft);margin:0;max-width:62ch}
+ol.plain{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.card{display:block;background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:16px;color:inherit;text-decoration:none;box-shadow:4px 4px 0 var(--shadow)}
+a.card:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--shadow)}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px}
+.sec{font:400 18px/1.2 "Archivo Black",sans-serif;text-transform:uppercase}
+.sec span{display:block;font:600 16px/1.4 "Archivo",sans-serif;text-transform:none}
+.meta{color:var(--soft);font-size:15px;margin:8px 0 0}
+.go{display:inline-block;margin-top:10px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.badge{display:inline-flex;gap:6px;align-items:center;border:2px solid var(--line);border-radius:99px;padding:3px 12px;font-size:15px;font-weight:600;color:var(--soft);background:var(--card)}
+.badge.ok{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
+.badge.err{border-color:var(--err);color:var(--err);background:var(--err-bg)}
+.badge.prog{border-color:var(--on-sun);color:var(--on-sun);background:var(--sun)}
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--ink)}
+.bar .wrap{padding-top:8px;padding-bottom:8px}
+.count{font:400 26px/1 "Anton",sans-serif;letter-spacing:.03em}
+.track{height:8px;border:1px solid var(--ink);border-radius:99px;margin-top:6px;overflow:hidden;background:var(--card)}
+.track i{display:block;height:100%;background:var(--sun);width:0}
+fieldset{border:0;padding:0;margin:20px 0 0;display:grid;gap:16px}
+.q{background:var(--card);border:2px solid color-mix(in srgb,var(--ink) 15%,transparent);border-radius:10px;padding:16px}
+.q label{display:block;font-weight:600;line-height:1.4}
+.q label b{font-family:"Archivo Black",sans-serif;margin-right:4px}
+.hint{color:var(--soft);font-size:15px;margin:4px 0 8px}
+.field{width:100%;min-height:48px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);padding:11px 12px;line-height:1.4}
+textarea.field{min-height:112px;resize:none;overflow:hidden}
+.field[aria-invalid=true]{border-color:var(--err)}
+.errtxt{color:var(--err);font-weight:600;font-size:15px;margin:8px 0 0}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+@media(min-width:600px){.btns{flex-direction:row}.btns>*{flex:1}}
+.btn{min-height:48px;display:flex;align-items:center;justify-content:center;border:2px solid var(--ink);border-radius:8px;padding:10px 20px;font:400 16px/1.2 "Archivo Black",sans-serif;text-transform:uppercase;cursor:pointer;text-decoration:none;background:var(--card);color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn[disabled]{opacity:.7;cursor:wait}
+.alert{border:2px solid var(--err);background:var(--err-bg);border-radius:10px;padding:16px;margin-top:20px}
+.alert p{margin:4px 0 0}.alert .t{color:var(--err);font-family:"Archivo Black",sans-serif;text-transform:uppercase;margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+.jump a{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border:2px solid var(--err);border-radius:6px;color:var(--err);font-weight:700;background:var(--card)}
+.score{border:2px solid;border-radius:12px;padding:20px;margin-top:10px}
+.score.pass{border-color:var(--ok);background:var(--ok-bg)}.score.fail{border-color:var(--err);background:var(--err-bg)}
+.big{font:400 clamp(56px,16vw,88px)/1 "Anton",sans-serif}
+.pass .big,.pass .verdict{color:var(--ok)}.fail .big,.fail .verdict{color:var(--err)}
+.verdict{font:400 19px/1.2 "Archivo Black",sans-serif;text-transform:uppercase;margin:8px 0 2px}
+.review li{background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:16px}
+dl{margin:12px 0 0;display:grid;gap:10px}dt{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+dd{margin:4px 0 0;padding:8px 12px;border-left:4px solid;border-radius:4px;white-space:pre-line}
+.yours dt{color:var(--err)}.yours dd{border-color:var(--err);background:var(--err-bg)}
+.official dt{color:var(--ok)}.official dd{border-color:var(--ok);background:var(--ok-bg)}
+.note{color:var(--soft);font-size:15px}
+footer{color:var(--soft);font-size:14px;padding:32px 0 40px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav aria-label="Primary"><a class="brand" href="#">Ordination Exam Practice</a><a class="navlink" href="#">All sections</a></nav></header>
+<div class="bar" id="bar" hidden><div class="wrap"><div class="row" style="align-items:baseline"><span class="sec" id="barSec"></span><span><span class="count" id="barCount"></span><span class="sr"> current question</span> <span class="meta" id="barAns" style="margin:0"></span></span></div><div class="track" aria-hidden="true"><i id="barFill"></i></div></div></div>
+<main id="main" class="wrap" tabindex="-1"></main>
+<div class="wrap"><footer>Practice tool. Answers save on this device as you type.</footer></div>
+<script type="application/json" id="exam-data">[{"id":1,"inputType":"short","questionText":"What does the word Bible mean?"},{"id":2,"inputType":"short","questionText":"What does Divinely Inspired mean?"},{"id":3,"inputType":"short","questionText":"What are the two divisions of the Bible?"},{"id":4,"inputType":"short","questionText":"How many books are there in the Bible?\na. How many in the Old Testament?\nb. How many in the New Testament?"},{"id":5,"inputType":"short","questionText":"What does the word testament mean?"},{"id":6,"inputType":"long","questionText":"What are the eight covenants of the Bible and to whom were they written?"},{"id":7,"inputType":"long","questionText":"What is meant when we speak of the \"infallibility of Scripture\"?"},{"id":8,"inputType":"short","questionText":"What are the other names for the five books of law?"},{"id":9,"inputType":"short","questionText":"What is the breakdown of the OT books?"},{"id":10,"inputType":"short","questionText":"How many major prophets are there?\na. Name them"},{"id":11,"inputType":"short","questionText":"How many minor prophets are there?\na. Name them"},{"id":12,"inputType":"short","questionText":"What is a prophet?"},{"id":13,"inputType":"short","questionText":"What is the difference between a prophet and a priest?"},{"id":14,"inputType":"short","questionText":"Name the books written by the major Prophets."},{"id":15,"inputType":"short","questionText":"What is the difference between a major and a minor prophet?"},{"id":16,"inputType":"long","questionText":"How many divisions are there to the book of Psalms?\na. Name them:"},{"id":17,"inputType":"long","questionText":"Who wrote the Psalms?"},{"id":18,"inputType":"short","questionText":"What is the breakdown of the NT Books?"},{"id":19,"inputType":"long","questionText":"What is the breakdown of the epistles?"},{"id":20,"inputType":"short","questionText":"What is the Principal language of the:\na. OT\nb. NT"},{"id":21,"inputType":"short","questionText":"What is the Greek version of the OT called?\na. What letters are used to designate this version?"},{"id":22,"inputType":"short","questionText":"Is there anything significant about the designations of the four Gospels?"},{"id":23,"inputType":"short","questionText":"What does the word synoptic mean?"},{"id":24,"inputType":"short","questionText":"What does the word Gospel mean?"},{"id":25,"inputType":"short","questionText":"Who wrote the Bible?"},{"id":26,"inputType":"short","questionText":"Does the Bible contain mistakes?"},{"id":27,"inputType":"short","questionText":"By what means did the writers pen the Bible?"},{"id":28,"inputType":"short","questionText":"What is the purpose of the Bible?"},{"id":29,"inputType":"short","questionText":"Who is the author of the Bible?"},{"id":30,"inputType":"short","questionText":"What is the revelation of the Bible?"},{"id":31,"inputType":"short","questionText":"What effect does the Bible have on our lives?"},{"id":32,"inputType":"short","questionText":"What is salvation?"},{"id":33,"inputType":"short","questionText":"What is the apocrypha?"},{"id":34,"inputType":"short","questionText":"What is the pseudepigrapha?"},{"id":35,"inputType":"short","questionText":"What determines the canonicity of the books in the Bible?"},{"id":36,"inputType":"short","questionText":"What does the word attribute mean?"},{"id":37,"inputType":"short","questionText":"It is stated that God possesses two kinds of attributes. What are they?"},{"id":38,"inputType":"short","questionText":"Name the Natural attributes of God."},{"id":39,"inputType":"short","questionText":"Name the moral attributes of God."},{"id":40,"inputType":"short","questionText":"Which of these does God share with man; moral or natural?"},{"id":41,"inputType":"short","questionText":"What does the word Trinity signify in Christian Doctrine?"},{"id":42,"inputType":"long","questionText":"Explain the doctrine of the Trinity?"},{"id":43,"inputType":"short","questionText":"What is meant by the deity of Christ?"},{"id":44,"inputType":"short","questionText":"How many gods are there in the world?"},{"id":45,"inputType":"short","questionText":"What is God?"},{"id":46,"inputType":"short","questionText":"Who is God?"},{"id":47,"inputType":"short","questionText":"What is God's name?"},{"id":48,"inputType":"short","questionText":"What does Jehovah mean?"},{"id":49,"inputType":"long","questionText":"How can one determine the true from the false gods in the Bible?"},{"id":50,"inputType":"short","questionText":"What does the word sovereignty mean?"},{"id":51,"inputType":"short","questionText":"What does the word holiness mean when used in relationship to God?"},{"id":52,"inputType":"short","questionText":"What is meant by the descriptive that says God is glorious?"},{"id":53,"inputType":"short","questionText":"What does the word Godhead mean?"},{"id":54,"inputType":"short","questionText":"According to the article, What is the difference between the Father, the Son, and the Holy Ghost?"},{"id":55,"inputType":"short","questionText":"According to the article what is the similarity between the Father, Son, and the Holy Ghost?"},{"id":56,"inputType":"short","questionText":"What is redemption?"},{"id":57,"inputType":"long","questionText":"What is the difference between redemption and salvation?"},{"id":58,"inputType":"short","questionText":"What are the offices of the Godhead?"},{"id":59,"inputType":"short","questionText":"What is meant when it is said that the human family would have dominion over the creations of God (Gen. 1:28)"},{"id":60,"inputType":"short","questionText":"Why was woman called the help meet of man?"},{"id":61,"inputType":"short","questionText":"What was the fall in the garden?"},{"id":62,"inputType":"short","questionText":"What was the penalty for this fall?"},{"id":63,"inputType":"short","questionText":"Who is called the second Adam?"},{"id":64,"inputType":"short","questionText":"What would have been the plight of man if God had not placed the angels to keep the way of the tree of life?"},{"id":65,"inputType":"short","questionText":"What did man fall from, the image or the likeness of God?"},{"id":66,"inputType":"short","questionText":"Which are we now being made like unto?"},{"id":67,"inputType":"short","questionText":"How did God create man?"},{"id":68,"inputType":"short","questionText":"From what state did man fall?"},{"id":69,"inputType":"short","questionText":"What is man void of?"},{"id":70,"inputType":"short","questionText":"What does it mean when we say \"man was created in holiness\"?"},{"id":71,"inputType":"short","questionText":"What is meant by voluntary transgression?"},{"id":72,"inputType":"long","questionText":"What is the difference between: Iniquity - Transgression - Trespasses - Sin?"},{"id":73,"inputType":"short","questionText":"What does it mean that man is a sinner not by constraint?"},{"id":74,"inputType":"short","questionText":"When we say man is \"positively inclined to evil\" what does this mean?"},{"id":75,"inputType":"short","questionText":"What does just condemnation mean?"},{"id":76,"inputType":"long","questionText":"There are seven judgments called for in scriptures; Name them"},{"id":77,"inputType":"short","questionText":"What was man created for?"},{"id":78,"inputType":"short","questionText":"What is the chief end of man?"},{"id":79,"inputType":"short","questionText":"What is the teaching that is contrary to creationism?"},{"id":80,"inputType":"short","questionText":"What does the word Salvation mean?"},{"id":81,"inputType":"short","questionText":"What does the word grace mean?"},{"id":82,"inputType":"long","questionText":"What are the tenses of Salvation?"},{"id":83,"inputType":"short","questionText":"What is the difference between salvation and redemption?"},{"id":84,"inputType":"long","questionText":"What is meant in Philippians 2:6-7 where it says Jesus made himself of no reputation?"},{"id":85,"inputType":"long","questionText":"What are the \"mediatorial offices of the Son of God\"?"},{"id":86,"inputType":"short","questionText":"How are sinners saved?"},{"id":87,"inputType":"long","questionText":"What does \"W H O L L Y\" mean and how is it different from H O L Y?"},{"id":88,"inputType":"short","questionText":"How was full atonement made for our sins?"},{"id":89,"inputType":"short","questionText":"Having risen from the dead, where is Jesus now?"},{"id":90,"inputType":"short","questionText":"What is Jesus qualified to be?"},{"id":91,"inputType":"short","questionText":"What constitutes the \"wonderful person\" of Christ?"},{"id":92,"inputType":"short","questionText":"What is the difference between O.T. and N.T. Atonement?"},{"id":93,"inputType":"short","questionText":"How did Jesus honor the Divine law?"},{"id":94,"inputType":"short","questionText":"What does it mean when we say he \"freely took upon him our nature\"?"},{"id":95,"inputType":"short","questionText":"What does it mean to \"honor the Divine Law\"?"},{"id":96,"inputType":"long","questionText":"What are some benefits of Salvation?"},{"id":97,"inputType":"short","questionText":"What is the great Gospel blessing which Christ provides to all that believe on His name?"},{"id":98,"inputType":"short","questionText":"What is the Gospel?"},{"id":99,"inputType":"short","questionText":"What is included in justification?"},{"id":100,"inputType":"short","questionText":"How does man come into the possession of justification?"},{"id":101,"inputType":"short","questionText":"What does the word solely mean?"},{"id":102,"inputType":"short","questionText":"How do we receive the perfect righteousness of God?"},{"id":103,"inputType":"short","questionText":"What does the word imputed mean?"},{"id":104,"inputType":"short","questionText":"What are the two kinds of justifications?"},{"id":105,"inputType":"short","questionText":"Which kind do we possess?"},{"id":106,"inputType":"long","questionText":"What is the difference between the two?"},{"id":107,"inputType":"short","questionText":"What does justification secure?"},{"id":108,"inputType":"short","questionText":"Who is the justifier and who is the justified?"},{"id":109,"inputType":"short","questionText":"What are the benefits of justification?"},{"id":110,"inputType":"long","questionText":"What is the difference between James' \"justification by works\" and Paul's \"justification by faith\"?"},{"id":111,"inputType":"short","questionText":"Was anyone justified before Calvary's cross?"},{"id":112,"inputType":"short","questionText":"Is Salvation free?"},{"id":113,"inputType":"short","questionText":"Did salvation cost you anything?"},{"id":114,"inputType":"short","questionText":"Did salvation cost anyone anything?"},{"id":115,"inputType":"short","questionText":"What is the immediate duty of all who hear the Gospel?"},{"id":116,"inputType":"short","questionText":"How should man receive the Gospel message?"},{"id":117,"inputType":"short","questionText":"What do the following words mean: Cordial / Penitent"},{"id":118,"inputType":"short","questionText":"What is faith?"},{"id":119,"inputType":"long","questionText":"What prevents the salvation of the worst person who ever lived?"},{"id":120,"inputType":"short","questionText":"What is meant by inherent depravity?"},{"id":121,"inputType":"short","questionText":"What is the consequence of rejecting the Gospel?"},{"id":122,"inputType":"short","questionText":"What is meant by an aggravated condemnation?"},{"id":123,"inputType":"short","questionText":"What is the purpose in preaching the Gospel to an unregenerate man?"},{"id":124,"inputType":"short","questionText":"What evidence can we witness in the life of a born again man?"},{"id":125,"inputType":"short","questionText":"What is the fruit of the Spirit?"},{"id":126,"inputType":"short","questionText":"Is there a difference between born again and regeneration?"},{"id":127,"inputType":"short","questionText":"What does regeneration consist of?"},{"id":128,"inputType":"short","questionText":"How is regeneration effected?"},{"id":129,"inputType":"short","questionText":"Can you explain the manner in which regeneration is effected?"},{"id":130,"inputType":"short","questionText":"What elements are at work in the process of regeneration?"},{"id":131,"inputType":"short","questionText":"According to the article, what are repentance and faith?"},{"id":132,"inputType":"short","questionText":"How are repentance and faith worked in our souls?"},{"id":133,"inputType":"short","questionText":"What is the difference between the Holy Spirit and the Holy Ghost?"},{"id":134,"inputType":"short","questionText":"We are said to be convinced of four things. What are they?"},{"id":135,"inputType":"long","questionText":"What do we mean by guilt, danger and helplessness?"},{"id":136,"inputType":"short","questionText":"What is meant by the way of salvation?"},{"id":137,"inputType":"long","questionText":"Because we are convinced, what should our recourse be?"},{"id":138,"inputType":"short","questionText":"What does unfeigned contrition mean?"},{"id":139,"inputType":"long","questionText":"When is or was Jesus Prophet, Priest and King?"},{"id":140,"inputType":"short","questionText":"What do we count on Jesus for?"},{"id":141,"inputType":"short","questionText":"What is the eternal purpose of God?"},{"id":142,"inputType":"short","questionText":"How are we elected?"},{"id":143,"inputType":"short","questionText":"There are two main schools of thought on the doctrine of Election. What are they?"},{"id":144,"inputType":"short","questionText":"How does God sanctify and save sinners?"},{"id":145,"inputType":"short","questionText":"Has God determined that some men cannot be saved?"},{"id":146,"inputType":"long","questionText":"What is meant by \"the means in connection with the end\"?"},{"id":147,"inputType":"short","questionText":"What is a display of God's sovereign goodness?"},{"id":148,"inputType":"short","questionText":"There are four things listed that describe the sovereignty of God. What are they?"},{"id":149,"inputType":"short","questionText":"What is man excluded from doing because of election?"},{"id":150,"inputType":"long","questionText":"What does election promote?"},{"id":151,"inputType":"short","questionText":"What does infinitely mean?"},{"id":152,"inputType":"long","questionText":"What is meant by \"it encourages the use of means in the highest degree\"?"},{"id":153,"inputType":"short","questionText":"What does ascertain mean?"},{"id":154,"inputType":"short","questionText":"How is election ascertained?"},{"id":155,"inputType":"short","questionText":"What is election the foundation of?"},{"id":156,"inputType":"short","questionText":"What should be our response to election?"},{"id":157,"inputType":"short","questionText":"What does God do in election?"},{"id":158,"inputType":"short","questionText":"What is meant by the free agency of man?"},{"id":159,"inputType":"short","questionText":"How is it possible that Jesus was sinless? Could He not have sinned or willed He not to sin?"},{"id":160,"inputType":"short","questionText":"What does infinitely mean?"},{"id":161,"inputType":"short","questionText":"On the cross of Calvary was our sin in Christ or on Christ?"},{"id":162,"inputType":"short","questionText":"There are two kinds of sanctification. What are they?"},{"id":163,"inputType":"short","questionText":"Which applies to man?"},{"id":164,"inputType":"short","questionText":"What is meant by the idea that sanctification is a progressive work?"},{"id":165,"inputType":"short","questionText":"How is sanctification maintained in the hearts of believers?"},{"id":166,"inputType":"short","questionText":"What are the appointed means to maintain a sanctified life?"},{"id":167,"inputType":"short","questionText":"When is sanctification begun?"},{"id":168,"inputType":"short","questionText":"When does it end?"},{"id":169,"inputType":"short","questionText":"What are the roles assigned to the Holy Spirit in this article?"},{"id":170,"inputType":"short","questionText":"What does self-denial mean?"},{"id":171,"inputType":"long","questionText":"What does it mean that we are partakers of His holiness?"},{"id":172,"inputType":"short","questionText":"What does the word church mean?"},{"id":173,"inputType":"short","questionText":"What are the three ways of gaining entrance into Church fellowship?"},{"id":174,"inputType":"short","questionText":"What are the three ways out of Church fellowship?"},{"id":175,"inputType":"short","questionText":"What are the ordinances of the Church?"},{"id":176,"inputType":"short","questionText":"Who are the Scriptural officers of the Church?"},{"id":177,"inputType":"short","questionText":"Why do we have Trustees in the Church?"},{"id":178,"inputType":"short","questionText":"What are the different kinds of Baptism?"},{"id":179,"inputType":"short","questionText":"Which do we adhere to in the Baptist polity?"},{"id":180,"inputType":"short","questionText":"Who is eligible to be baptized?"},{"id":181,"inputType":"short","questionText":"Do we baptize infants as Baptists? Why or Why not?"},{"id":182,"inputType":"short","questionText":"By what authority do we baptize in the name of Jesus only or by the Trinitarian formula?"},{"id":183,"inputType":"long","questionText":"In Acts 2:38 and 19:5, why did Peter and Paul respectively, baptize in the name of Jesus only?"},{"id":184,"inputType":"long","questionText":"What is the purpose of Baptism?"},{"id":185,"inputType":"short","questionText":"What is the effect of the baptism in a believer's life?"},{"id":186,"inputType":"short","questionText":"What are the elements used in the Lord's Supper?"},{"id":187,"inputType":"short","questionText":"What is the significance of the Lord's supper?"},{"id":188,"inputType":"long","questionText":"There are two other views relative to the Lord's supper. Name them and describe who are the adherents to each?"},{"id":189,"inputType":"long","questionText":"If you ran out of either element during communion, what would you substitute to complete your communion?"}]</script>
+<script>
+{
+const DATA = JSON.parse(document.getElementById('exam-data').textContent);
+const SIZE = 30, RATE = 0.8, TOTAL = DATA.length, NSEC = Math.ceil(TOTAL / SIZE);
+const ARTICLES = [[1,35,"The Holy Bible"],[36,58,"Of the True God"],[59,79,"The Fall of Man"],[80,96,"Of the Way of Salvation"],[97,111,"Of Justification"],[112,125,"The Freeness of Salvation"],[126,130,"Grace in Regeneration"],[131,140,"Of Repentance and Faith"],[141,161,"God's Purpose of Grace"],[162,171,"Of Sanctification"],[172,177,"A Gospel Church"],[178,189,"Baptism and the Lord's Supper"]];
+const meta = id => { const first=(id-1)*SIZE+1, last=Math.min(id*SIZE,TOTAL), count=last-first+1;
+  return {id, first, last, count, pass: Math.ceil(count*RATE), topics: ARTICLES.filter(a=>a[1]>=first&&a[0]<=last).map(a=>a[2])}; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const main = $('main');
+
+// ---------- storage (per-viewer convenience; never required) ----------
+const K = { ans: s => 'gcc-ord:v1:ans:'+s, last: s => 'gcc-ord:v1:last:'+s, res: 'gcc-ord:v1:res' };
+const load = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
+const drop = k => { try { localStorage.removeItem(k); } catch {} };
+
+// ---------- grading happens on the server ----------
+const API = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/') + 'api/grade.php';
+async function grade(sec, answers){
+  const ids = DATA.filter(q => Math.ceil(q.id/SIZE) === sec).map(q => q.id);
+  const res = await fetch(API, {method:'POST', headers:{'content-type':'application/json'},
+    body: JSON.stringify({section: sec, answers: Object.fromEntries(ids.map(id => [id, answers[id] || '']))})});
+  if (!res.ok) throw new Error('Grading failed (' + res.status + ')');
+  return res.json();
+}
+
+// ---------- views ----------
+function badge(m){
+  const ans = Object.values(load(K.ans(m.id), {})).filter(v => String(v).trim()).length;
+  const r = load(K.res, {})[m.id];
+  if (ans) return `<span class="badge prog">In progress · ${ans} of ${m.count}</span>`;
+  if (r) return r.passed ? `<span class="badge ok"><span aria-hidden="true">✓</span> Passed · ${r.percent}%</span>` : `<span class="badge err"><span aria-hidden="true">!</span> Needs review · ${r.percent}%</span>`;
+  return `<span class="badge">Not started</span>`;
+}
+function home(){
+  $('bar').hidden = true; document.title = 'Ordination Exam Practice';
+  const sections = Array.from({length:NSEC}, (_, i) => meta(i+1));
+  main.innerHTML = `<h1>Ordination Exam</h1>
+  <p class="lede">${TOTAL} questions on the Articles of Faith, in ${NSEC} sections. Pass each section with 80% (24 of 30). Your answers save on this device as you type.</p>
+  <section aria-labelledby="sh"><h2 id="sh">Choose a section</h2><ol class="plain">${sections.map(m => `<li><a class="card" href="#section-${m.id}">
+    <div class="row"><h3 class="sec">Section ${m.id}<span>Questions ${m.first}–${m.last}</span></h3>${badge(m)}</div>
+    <p class="meta">${m.topics.map(esc).join(' · ')}<br>${m.count} questions · pass with ${m.pass}</p>
+    <span class="go">Open<span class="sr"> section ${m.id}</span> <span aria-hidden="true">→</span></span></a></li>`).join('')}</ol></section>`;
+}
+
+let state = null;
+function exam(sec){
+  const m = meta(sec), qs = DATA.filter(q => Math.ceil(q.id/SIZE) === sec);
+  const answers = load(K.ans(sec), {});
+  state = {sec, m, qs, answers, missing:[], confirm:false, current:1};
+  document.title = `Section ${sec}: Questions ${m.first}–${m.last} · Ordination Exam Practice`;
+  const last = load(K.last(sec), null);
+  if (last && !Object.values(answers).some(v => String(v).trim())) return results(last);
+  $('bar').hidden = false; $('barSec').textContent = 'Section ' + sec;
+  main.innerHTML = `<h1>Section ${sec}: Questions ${m.first}–${m.last}</h1>
+  <p class="lede">${m.topics.map(esc).join(' · ')}. Pass with ${m.pass} of ${m.count} correct.</p>
+  <form id="f" novalidate><fieldset><legend class="sr">Section ${sec}: answer each question</legend>
+  ${qs.map((q, i) => `<div class="q" data-i="${i+1}"><label for="q-${q.id}"><b>${q.id}.</b> ${esc(q.questionText).replace(/\n/g,'<br>')}</label>
+    <p class="hint" id="q-${q.id}-hint">Question ${i+1} of ${qs.length} · ${q.inputType==='long'?'Answer in a sentence or two':'Short answer'}</p>
+    ${q.inputType==='long' ? `<textarea class="field" id="q-${q.id}" data-id="${q.id}" rows="3" maxlength="2000" aria-describedby="q-${q.id}-hint" spellcheck="true"></textarea>`
+      : `<input class="field" type="text" id="q-${q.id}" data-id="${q.id}" maxlength="2000" autocomplete="off" enterkeyhint="next" aria-describedby="q-${q.id}-hint" spellcheck="true">`}
+    <p class="errtxt" id="q-${q.id}-err" hidden><span aria-hidden="true">! </span>This question is blank.</p></div>`).join('')}
+  </fieldset>
+  <div id="live" aria-live="polite" tabindex="-1"></div>
+  <div class="btns"><button class="btn primary" id="submit" type="submit">Submit section</button><a class="btn" href="#">Save and exit</a></div>
+  <p class="note">Answers save automatically on this device as you type.</p></form>`;
+  for (const el of main.querySelectorAll('.field')) { el.value = answers[el.dataset.id] || ''; if (el.tagName==='TEXTAREA') grow(el); }
+  progress();
+  const f = $('f');
+  f.addEventListener('input', e => { const el = e.target; if (!el.dataset.id) return;
+    state.answers[el.dataset.id] = el.value; save(K.ans(sec), state.answers); if (el.tagName==='TEXTAREA') grow(el);
+    if (el.value.trim()) markMissing(+el.dataset.id, false); progress(); });
+  f.addEventListener('focusin', e => { const box = e.target.closest('.q'); if (box) { state.current = +box.dataset.i; progress(); } });
+  f.addEventListener('submit', submit);
+  observe();
+}
+const grow = el => { el.style.height = 'auto'; el.style.height = (el.scrollHeight + 4) + 'px'; };
+function progress(){
+  const n = state.qs.filter(q => String(state.answers[q.id] || '').trim()).length;
+  $('barCount').textContent = `${state.current} / ${state.qs.length}`;
+  $('barAns').textContent = `${n} answered`;
+  $('barFill').style.width = Math.round(n / state.qs.length * 100) + '%';
+}
+let io = null;
+function observe(){
+  io?.disconnect();
+  io = new IntersectionObserver(es => { const a = document.activeElement; if (a && a.classList?.contains('field')) return;
+    const v = es.filter(e => e.isIntersecting).map(e => +e.target.dataset.i); if (v.length) { state.current = Math.min(...v); progress(); } },
+    {rootMargin:'-120px 0px -55% 0px'});
+  main.querySelectorAll('.q').forEach(b => io.observe(b));
+}
+function markMissing(id, on){
+  const el = $('q-'+id), err = $('q-'+id+'-err'); if (!el) return;
+  el.setAttribute('aria-invalid', on ? 'true' : 'false'); err.hidden = !on;
+  el.setAttribute('aria-describedby', `q-${id}-hint` + (on ? ` q-${id}-err` : ''));
+  state.missing = on ? [...new Set([...state.missing, id])] : state.missing.filter(x => x !== id);
+}
+async function submit(e){
+  e.preventDefault();
+  const live = $('live'), btn = $('submit');
+  const blank = state.qs.filter(q => !String(state.answers[q.id] || '').trim()).map(q => q.id);
+  if (blank.length && !state.confirm) {
+    blank.forEach(id => markMissing(id, true)); state.confirm = true; btn.textContent = 'Submit anyway';
+    live.innerHTML = `<div class="alert"><p class="t">${blank.length} ${blank.length===1?'question is':'questions are'} blank</p><p>Blank answers are marked wrong. Fill them in, or submit anyway.</p>
+      <ul class="jump">${blank.map(id => `<li><a href="#q-${id}" data-jump="${id}"><span class="sr">Go to question </span>${id}</a></li>`).join('')}</ul></div>`;
+    live.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); const t = $('q-'+a.dataset.jump); t.scrollIntoView({block:'center'}); t.focus(); }));
+    live.focus(); return;
+  }
+  btn.disabled = true; btn.textContent = 'Grading…';
+  let r;
+  try { r = await grade(state.sec, state.answers); }
+  catch { btn.disabled = false; btn.textContent = 'Submit section';
+    live.innerHTML = '<div class="alert"><p class="t">We couldn\'t grade this section</p><p>Check your connection and try again. Your answers are still saved.</p></div>'; live.focus(); return; }
+  const all = load(K.res, {}); all[state.sec] = {percent:r.percent, correct:r.correct, total:r.total, passed:r.passed, at:new Date().toISOString()}; save(K.res, all);
+  save(K.last(state.sec), r); drop(K.ans(state.sec)); state.answers = {};
+  results(r); window.scrollTo(0, 0);
+}
+function results(r){
+  io?.disconnect();
+  $('bar').hidden = false; $('barSec').textContent = 'Section ' + r.section; $('barCount').textContent = ''; $('barAns').textContent = 'Results'; $('barFill').style.width = '100%';
+  const m = meta(r.section), wrong = r.results.filter(x => !x.correct), last = r.section >= NSEC;
+  main.innerHTML = `<h1>Section ${m.id}: Questions ${m.first}–${m.last}</h1><p class="lede">${m.topics.map(esc).join(' · ')}.</p>
+  <section aria-labelledby="rh"><h2 id="rh" tabindex="-1">Your results</h2>
+  <div class="score ${r.passed?'pass':'fail'}" role="status" aria-live="polite"><div class="big">${r.percent}%</div>
+    <p class="verdict"><span aria-hidden="true">${r.passed?'✓ ':'! '}</span>${r.passed?'Pass':'Needs review'}</p>
+    <p style="margin:0">${r.correct} of ${r.total} correct. Passing is ${r.passMark} of ${r.total} (80%).</p></div>
+  <div class="btns"><button class="btn" id="retake" type="button">Retake section</button><a class="btn primary" href="${last?'#':'#section-'+(r.section+1)}">${last?'Back to all sections':'Next section'}</a></div>
+  ${wrong.length ? `<section aria-labelledby="wh"><h2 id="wh">Questions to review (${wrong.length})</h2><ol class="plain review">${wrong.map(x => `<li>
+    <h3><b style="font-family:'Archivo Black',sans-serif">${x.id}.</b> ${esc(x.questionText)}</h3>
+    <dl><div class="yours"><dt>Your answer</dt><dd>${x.userAnswer.trim() ? esc(x.userAnswer) : '<em>(left blank)</em>'}</dd></div>
+    <div class="official"><dt>Official answer</dt><dd>${esc(x.referenceAnswer)}</dd></div></dl></li>`).join('')}</ol></section>`
+    : '<p><strong>Every answer was correct.</strong></p>'}
+  ${!r.aiReviewed && wrong.some(x => x.userAnswer.trim()) ? '<p class="note">Graded by keyword and scripture matching. If an answer above says the same thing in other words, count it as correct.</p>' : ''}
+  </section>`;
+  $('retake').addEventListener('click', () => { drop(K.last(r.section)); drop(K.ans(r.section)); exam(r.section); window.scrollTo(0,0); $('q-'+meta(r.section).first)?.focus(); });
+  $('rh').focus();
+}
+function route(){
+  const m = /^#section-(\d+)$/.exec(location.hash);
+  const sec = m ? +m[1] : 0;
+  if (sec >= 1 && sec <= NSEC) exam(sec); else home();
+  if (!m) window.scrollTo(0, 0);
+}
+addEventListener('hashchange', () => { route(); main.focus({preventScroll:true}); window.scrollTo(0,0); });
+route();
+}
+</script>
+</body>
+</html>
