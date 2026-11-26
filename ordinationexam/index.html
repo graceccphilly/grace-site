@@ -143,7 +143,7 @@ function home(){
   $('bar').hidden = true; document.title = 'Ordination Exam Practice';
   const sections = Array.from({length:NSEC}, (_, i) => meta(i+1));
   main.innerHTML = `<h1>Ordination Exam</h1>
-  <p class="lede">${TOTAL} questions on the Articles of Faith, in ${NSEC} sections. Pass each section with 80% (24 of 30). Your answers save on this device as you type.</p>
+  <p class="lede">${TOTAL} questions in ${NSEC} sections. Pass each section with 80%. Your answers save on this device as you type.</p>
   <section aria-labelledby="sh"><h2 id="sh">Choose a section</h2><ol class="plain">${sections.map(m => `<li><a class="card" href="#section-${m.id}">
     <div class="row"><h3 class="sec">Section ${m.id}<span>Questions ${m.first}–${m.last}</span></h3>${badge(m)}</div>
     <p class="meta">${m.topics.map(esc).join(' · ')}<br>${m.count} questions · pass with ${m.pass}</p>
