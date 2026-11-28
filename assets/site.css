@@ -671,3 +671,6 @@ dialog.donate::backdrop { background: rgba(8, 8, 7, .78); }
   .give-hero .way p:not(.label) { font-size: .8125rem; line-height: 1.35; }
   .give-hero .way .btn { margin-top: 6px; min-height: 42px; }
 }
+
+/* WebP photos are wrapped in <picture>; let the <img> inside lay out exactly as before */
+picture { display: contents; }

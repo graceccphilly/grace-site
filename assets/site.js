@@ -87,10 +87,17 @@ var EMBEDS = true; // true on the hosted site; set false to test without Google 
       a.appendChild(note);
     });
     if (EMBEDS && $("#map")) {
+      // The map loads only when it is about to scroll into view (it is in the footer), so it does not slow the first load.
+      var mapBox = $("#map"), mapLoad = function () {
       var mf = document.createElement("iframe");
       mf.src = spot.embed || ("https://www.google.com/maps?q=" + q + "&z=15&output=embed");
       mf.title = "Google Map showing " + full; mf.loading = "lazy"; mf.referrerPolicy = "strict-origin-when-cross-origin"; mf.allowFullscreen = true;
-      $("#map").prepend(mf); $("#map").classList.add("live");
+      mapBox.prepend(mf); mapBox.classList.add("live");
+      };
+      if ("IntersectionObserver" in window) {
+        var mapIO = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { mapIO.disconnect(); mapLoad(); } }, { rootMargin: "300px" });
+        mapIO.observe(mapBox);
+      } else { mapLoad(); }
     }
   }
 
