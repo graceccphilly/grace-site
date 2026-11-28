@@ -11,6 +11,29 @@
 DirectoryIndex index.html
 Options -MultiViews
 
+# =====================================================================================
+#  SITE HOUSEKEEPING (added 2026-11-27)
+# =====================================================================================
+# No public folder listings (e.g. /images/ shows nothing instead of every file name)
+Options -Indexes
+
+# Friendly "page not found" page
+ErrorDocument 404 /404.html
+
+# Old copies and working files are never served: *_old, *.html_old, "name copy.jpg", backups
+<FilesMatch "(_old(\..*)?|\.html_.*|\scopy\..*|\.bak|\.orig|~|\.DS_Store)$">
+  Require all denied
+</FilesMatch>
+
+# Basic security headers
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
