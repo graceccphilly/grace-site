@@ -24,11 +24,9 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://gracecommunityphilly.org/watch#webpage", "url": "https://gracecommunityphilly.org/watch", "name": "Watch Online | Live Worship & Sermons | Grace Community Church", "description": "Worship with Grace Community Church live on Facebook and YouTube every Sunday at 12:00 PM, join Wednesday Bible study on Zoom at 7:00 PM, and watch past sermons.", "inLanguage": "en-US", "isPartOf": {"@id": "https://gracecommunityphilly.org/#website"}, "about": {"@id": "https://gracecommunityphilly.org/#church"}, "breadcrumb": {"@id": "https://gracecommunityphilly.org/watch#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://gracecommunityphilly.org/watch#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gracecommunityphilly.org/"}, {"@type": "ListItem", "position": 2, "name": "Watch online", "item": "https://gracecommunityphilly.org/watch"}]}, {"@type": "WebSite", "@id": "https://gracecommunityphilly.org/#website", "name": "Grace Community Church", "url": "https://gracecommunityphilly.org/"}, {"@type": "Church", "@id": "https://gracecommunityphilly.org/#church", "name": "Grace Community Church", "url": "https://gracecommunityphilly.org/", "telephone": "+1-215-487-9022", "email": "info@gracecommunityphilly.org", "address": {"@type": "PostalAddress", "streetAddress": "401 Lombard St", "addressLocality": "Philadelphia", "addressRegion": "PA", "postalCode": "19147", "addressCountry": "US"}, "sameAs": ["https://www.facebook.com/gracecommunityphilly/", "https://www.instagram.com/gracecommunityphilly/", "https://www.youtube.com/@GraceCommunityPhilly", "https://g.page/r/CaL5qLgTYU67EBM"], "hasMap": "https://g.page/r/CaL5qLgTYU67EBM"}, {"@type": "VideoObject", "name": "My, My, My", "description": "Is Psalm 23 really a love song? Preached at The People’s Baptist Church in Philadelphia.", "thumbnailUrl": "https://gracecommunityphilly.org/images/sermon-2026-11-08.jpg", "uploadDate": "2026-11-08", "contentUrl": "https://www.youtube.com/watch?v=PA3pZ2XXhvI", "embedUrl": "https://www.youtube.com/embed/PA3pZ2XXhvI"}, {"@type": "VideoObject", "name": "If You Want Better Answers, Ask Better Questions", "description": "Sermon by Rev. Dr. Arian B. Harris. John 18:33–40 (NRSVUE) · October 11, 2026.", "thumbnailUrl": "https://gracecommunityphilly.org/images/sermon-2026-10-11.jpg", "uploadDate": "2026-10-11", "contentUrl": "https://www.youtube.com/watch?v=ulzyHtQF1J8", "embedUrl": "https://www.youtube.com/embed/ulzyHtQF1J8"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&family=Archivo+Black&family=Permanent+Marker&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&family=Archivo+Black&family=Permanent+Marker&display=swap"></noscript>
-<link rel="stylesheet" href="/assets/site.css?v=20261129">
+<link rel="preload" href="/assets/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=20261203">
 <style>
 /* ===== Inner pages: about, visit, watch, events (page-only styles; the rest is assets/site.css) ===== */
 .ip-hero .crumbs { padding-top: 18px; }
@@ -150,7 +148,7 @@
         <h3>Wednesday Bible study</h3>
         <dl>
           <div class="row"><dt>Every Wednesday</dt><dd class="t">7:00&nbsp;PM</dd><dd class="w">Join the conversation on Zoom, or watch on Facebook Live</dd></div>
-          <div class="row"><dt>Zoom meeting ID</dt><dd class="t" style="font-size:1.375rem">880 2297 9559</dd><dd class="w">Passcode: <b>19061906</b> · <a href="https://us06web.zoom.us/j/88022979559?pwd=G7K6SVRMGFtdgMQQwhhbsYrDfUQAPT.1" target="_blank" rel="noopener">Join on Zoom<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
+          <div class="row"><dt>Join from any device</dt><dd class="t" style="font-size:1.375rem">Zoom</dd><dd class="w"><a href="https://us06web.zoom.us/j/88022979559?pwd=G7K6SVRMGFtdgMQQwhhbsYrDfUQAPT.1" target="_blank" rel="noopener">Join on Zoom<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
         </dl>
       </div>
     </div>
@@ -161,10 +159,10 @@
 <section class="section tint" id="sermon" aria-labelledby="sermon-h">
   <div class="wrap sermon">
     <div class="video">
-      <a class="video-poster" href="https://www.youtube.com/watch?v=PA3pZ2XXhvI" target="_blank" rel="noopener" aria-label="Play the latest sermon: My, My, My (opens YouTube in a new tab)">
-        <img src="/images/sermon-2026-11-08.jpg" width="1280" height="720" alt="" decoding="async">
+      <a class="video-poster" href="https://www.youtube.com/watch?v=PA3pZ2XXhvI" target="_blank" rel="noopener">
+        <picture><source type="image/webp" srcset="/images/sermon-2026-11-08-640.webp 640w, /images/sermon-2026-11-08-1280.webp 1280w" sizes="(max-width: 860px) 92vw, 640px"><img src="/images/sermon-2026-11-08.jpg" width="1280" height="720" alt="" decoding="async"></picture>
         <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        <span class="host" aria-hidden="true">Watch on YouTube</span>
+        <span class="host" aria-hidden="true">Watch on YouTube</span><span class="sr-only">Play the latest sermon: My, My, My</span>
       </a>
     </div>
     <div class="sermon-copy">
@@ -188,7 +186,7 @@
     </div>
     <div class="vlist">
     <article class="vcard">
-      <a class="thumb" href="https://www.youtube.com/watch?v=ulzyHtQF1J8" target="_blank" rel="noopener" aria-label="Watch sermon: If You Want Better Answers, Ask Better Questions on YouTube (opens in a new tab)"><img src="/images/sermon-2026-10-11.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="kind" aria-hidden="true">Sermon</span></a>
+      <a class="thumb" href="https://www.youtube.com/watch?v=ulzyHtQF1J8" target="_blank" rel="noopener" aria-label="Watch sermon: If You Want Better Answers, Ask Better Questions on YouTube (opens in a new tab)"><picture><source type="image/webp" srcset="/images/sermon-2026-10-11-640.webp 640w, /images/sermon-2026-10-11-1280.webp 1280w" sizes="(max-width: 600px) 92vw, 360px"><img src="/images/sermon-2026-10-11.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"></picture><span class="kind" aria-hidden="true">Sermon</span></a>
       <div class="body">
         <h3>If You Want Better Answers, Ask Better Questions</h3>
         <p class="ref" style="font-weight:700;color:var(--ink)">John 18:33–40 (NRSVUE)&nbsp;· October 11, 2026</p>
@@ -208,7 +206,7 @@
     </div>
     <div class="vlist">
     <article class="vcard" style="color:var(--ink)">
-      <a class="thumb" href="/biblestudy/thisweek/methodism101-session1-parts3-4-slides.pdf" target="_blank" rel="noopener" aria-label="Open the slides for Methodism 101, Parts 3 and 4 (PDF, opens in a new tab)"><img src="/images/bible-study-methodism101-p3p4.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="kind" aria-hidden="true">Slides</span></a>
+      <a class="thumb" href="/biblestudy/thisweek/methodism101-session1-parts3-4-slides.pdf" target="_blank" rel="noopener" aria-label="Open the slides for Methodism 101, Parts 3 and 4 (PDF, opens in a new tab)"><picture><source type="image/webp" srcset="/images/bible-study-methodism101-p3p4-640.webp 640w, /images/bible-study-methodism101-p3p4-1280.webp 1280w" sizes="(max-width: 600px) 92vw, 360px"><img src="/images/bible-study-methodism101-p3p4.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"></picture><span class="kind" aria-hidden="true">Slides</span></a>
       <div class="body">
         <h3>Methodism: 101, Parts 3 &amp; 4: What Methodists Believe</h3>
         <p class="ref" style="font-weight:700;color:var(--ink)">Methodism 101&nbsp;· November&nbsp;11, 2026</p>
@@ -306,6 +304,6 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=20261128"></script>
+<script src="/assets/site.js?v=20261203"></script>
 </body>
 </html>

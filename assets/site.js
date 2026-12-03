@@ -26,10 +26,13 @@ var SITE = {
 
   // Whole-page background photo. It stays fixed while the page scrolls, under a cream layer at 85%.
   // The image files sit in the "images" folder. Use "" for plain cream.
-  pageImage:      "images/background.jpg",
-  pageImageSmall: "images/background-phone.jpg",   // taller crop used on phones; "" to use the main photo everywhere
+  pageImage:      "images/background.webp",
+  pageImageSmall: "images/background-phone.webp",   // taller crop used on phones; "" to use the main photo everywhere
 
   // Optional photo behind each hero slide on the home page (1920x1080), e.g. welcome: "images/hero-welcome.jpg".
+  // true when the photo files already have the 85% cream layer baked in (the .webp files do; the old .jpg files do not)
+  pageImageBaked: true,
+
   heroImages:  { welcome: "", launch: "", bible: "", food: "" },
   // Colour laid over each slide photo at 85% opacity: "light" (cream, dark text) or "dark" (black, light text).
   heroTone:    "light",
@@ -62,6 +65,7 @@ var EMBEDS = true; // true on the hosted site; set false to test without Google 
     document.documentElement.style.setProperty("--page-image", 'url("' + abs(SITE.pageImage) + '")');
     if (SITE.pageImageSmall) document.documentElement.style.setProperty("--page-image-small", 'url("' + abs(SITE.pageImageSmall) + '")');
     document.documentElement.classList.add("has-page-bg");
+    if (SITE.pageImageBaked) document.documentElement.classList.add("bg-baked");
   }
   if ($("#year")) $("#year").textContent = Math.max(2026, today.getFullYear());
 

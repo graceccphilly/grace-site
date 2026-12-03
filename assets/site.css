@@ -24,6 +24,15 @@
    Breakpoints used: 1200px (mobile menu), 860px (hero/sermon stack), 820/760/720/700px,
    640/600/560/520px, 480px and 380px (small phones).
    ===================================================================================== */
+/* ---------- Web fonts: self-hosted in assets/fonts (no Google Fonts request; latin subset, SIL OFL) ---------- */
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/archivo-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/archivo-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/archivo-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/archivo-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Archivo Black"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/archivo-black-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Anton"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/anton-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Permanent Marker"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/permanent-marker-latin-400-normal.woff2") format("woff2"); }
+
 /* ---------- Design tokens ---------- */
 :root {
   color-scheme: only light; /* always the cream look, even on devices set to dark mode */
@@ -83,9 +92,10 @@ button { font: inherit; color: inherit; }
 /* Page background photo: fixed to the screen, so it stays put while the page scrolls.
    A cream layer at 85% sits over it. Set the image in SITE.pageImage. */
 .has-page-bg body::before, .has-page-bg body::after { content: ""; position: fixed; left: 0; top: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -1; pointer-events: none; }
-.has-page-bg body::before { background: var(--page-image) center / cover no-repeat; }
+.has-page-bg body::before { background: var(--page-image) center / cover no-repeat; transform: translateZ(0); will-change: transform; }  /* own GPU layer: no repaint while scrolling */
 @media (max-width: 700px) { .has-page-bg body::before { background-image: var(--page-image-small, var(--page-image)); } }
 .has-page-bg body::after { background: var(--paper); opacity: .85; }
+.bg-baked body::after { display: none; }  /* SITE.pageImageBaked: the cream layer is already in the photo, so one layer instead of two */
 .has-page-bg .hero { background: transparent; }
 .has-page-bg .section.tint { background: linear-gradient(rgba(239, 228, 208, .6), rgba(239, 228, 208, 0)); }
 
