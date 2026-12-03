@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- about.html: shares its header, footer, CSS (assets/site.css) and script (assets/site.js) with the home page. Page-only styles are in the <style> block below. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About Us | Grace Community Church (CME), Philadelphia</title>
+<meta name="description" content="Grace Community Church is a Christian Methodist Episcopal (CME) congregation in South Philadelphia. Our story, what we believe and our pastor, Rev. Dr. Arian B. Harris.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://gracecommunityphilly.org/about">
+<meta property="og:url" content="https://gracecommunityphilly.org/about">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grace Community Church">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="About Us | Grace Community Church (CME), Philadelphia">
+<meta property="og:description" content="Grace Community Church is a Christian Methodist Episcopal (CME) congregation in South Philadelphia. Our story, what we believe and our pastor, Rev. Dr. Arian B. Harris.">
+<meta property="og:image" content="https://gracecommunityphilly.org/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["WebPage", "AboutPage"], "@id": "https://gracecommunityphilly.org/about#webpage", "url": "https://gracecommunityphilly.org/about", "name": "About Us | Grace Community Church (CME), Philadelphia", "description": "Grace Community Church is a Christian Methodist Episcopal (CME) congregation in South Philadelphia. Our story, what we believe and our pastor, Rev. Dr. Arian B. Harris.", "inLanguage": "en-US", "isPartOf": {"@id": "https://gracecommunityphilly.org/#website"}, "about": {"@id": "https://gracecommunityphilly.org/#church"}, "breadcrumb": {"@id": "https://gracecommunityphilly.org/about#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://gracecommunityphilly.org/about#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gracecommunityphilly.org/"}, {"@type": "ListItem", "position": 2, "name": "About Grace", "item": "https://gracecommunityphilly.org/about"}]}, {"@type": "WebSite", "@id": "https://gracecommunityphilly.org/#website", "name": "Grace Community Church", "url": "https://gracecommunityphilly.org/"}, {"@type": "Church", "@id": "https://gracecommunityphilly.org/#church", "name": "Grace Community Church", "url": "https://gracecommunityphilly.org/", "telephone": "+1-215-487-9022", "email": "info@gracecommunityphilly.org", "address": {"@type": "PostalAddress", "streetAddress": "401 Lombard St", "addressLocality": "Philadelphia", "addressRegion": "PA", "postalCode": "19147", "addressCountry": "US"}, "sameAs": ["https://www.facebook.com/gracecommunityphilly/", "https://www.instagram.com/gracecommunityphilly/", "https://www.youtube.com/@GraceCommunityPhilly", "https://g.page/r/CaL5qLgTYU67EBM"], "hasMap": "https://g.page/r/CaL5qLgTYU67EBM"}, {"@type": "Person", "@id": "https://gracecommunityphilly.org/about#pastor", "name": "Arian B. Harris", "honorificPrefix": "Rev. Dr.", "jobTitle": "Pastor", "worksFor": {"@id": "https://gracecommunityphilly.org/#church"}, "image": "https://gracecommunityphilly.org/images/pastor.jpg"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&family=Archivo+Black&family=Permanent+Marker&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&family=Archivo+Black&family=Permanent+Marker&display=swap"></noscript>
+<link rel="stylesheet" href="/assets/site.css?v=20261129">
+<style>
+/* ===== Inner pages: about, visit, watch, events (page-only styles; the rest is assets/site.css) ===== */
+.ip-hero .crumbs { padding-top: 18px; }
+.ip-hero .crumbs + .wrap { padding-top: clamp(20px, 4vw, 48px); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 0; list-style: none; padding: 0; margin: 0; font-size: .8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+.crumbs li + li::before { content: "/"; margin: 0 10px; color: var(--ink-soft); }
+.crumbs a { color: var(--ink); }
+.ip-hero .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; }
+.prose { display: grid; gap: 16px; align-content: start; }
+.prose p, .prose li { max-width: 64ch; }
+.prose .label { color: var(--ink-soft); }
+.prose h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(1.25rem, 2.6vw, 1.625rem); line-height: 1.1; margin-top: 10px; }
+.two-col { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+@media (max-width: 860px) { .two-col { grid-template-columns: minmax(0, 1fr); } }
+.bio-h { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1; letter-spacing: -.015em; }
+.bio { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: clamp(28px, 5vw, 60px); align-items: start; }
+.bio .photo-slot { max-width: 320px; }
+@media (max-width: 760px) { .bio { grid-template-columns: minmax(0, 1fr); } .bio .photo-slot { max-width: 260px; } }
+.ticks { display: grid; gap: 10px; list-style: none; padding: 0; margin: 0; }
+.ticks li { padding-left: 16px; border-left: 4px solid var(--sun); }
+.ticks b { display: block; }
+.creedbox { border: 3px solid var(--edge); background: var(--card); box-shadow: 10px 10px 0 var(--sun); padding: clamp(20px, 3vw, 32px); display: grid; gap: 12px; }
+.creedbox p { font-family: var(--serif); font-size: 1.0625rem; line-height: 1.6; max-width: 62ch; }
+@media (max-width: 480px) { .creedbox { box-shadow: 6px 6px 0 var(--sun); } }
+.timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; }
+.timeline li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 4px 20px; padding: 14px 0; border-top: 1px solid var(--line); }
+.timeline li:first-child { border-top: 0; }
+.timeline .d { font-family: var(--tall); font-size: 1.375rem; line-height: 1.1; text-transform: uppercase; }
+.timeline p { color: var(--ink-soft); max-width: 60ch; }
+@media (max-width: 560px) { .timeline li { grid-template-columns: minmax(0, 1fr); } }
+.qa { display: grid; gap: 12px; max-width: 62rem; }
+.qa details { border: 3px solid var(--edge); background: var(--card); }
+.qa summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 16px; padding: 16px 20px; font-family: var(--display); font-size: clamp(1rem, 2vw, 1.1875rem); text-transform: uppercase; letter-spacing: .01em; }
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary::before { content: "+"; flex: none; width: 30px; height: 30px; display: grid; place-items: center; background: var(--sun); color: var(--on-sun); font-family: var(--body); font-weight: 700; font-size: 1.375rem; line-height: 1; }
+.qa details[open] summary { background: var(--band); color: var(--on-band); --ring: var(--sun); }
+.qa details[open] summary::before { content: "–"; }
+.qa .a { padding: 18px 20px 22px; border-top: 3px solid var(--edge); display: grid; gap: 12px; }
+.qa .a p { max-width: 66ch; color: var(--ink-soft); }
+.vlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 30px; }
+.vcard { background: var(--card); border: 3px solid var(--edge); display: flex; flex-direction: column; min-width: 0; }
+.vcard .thumb { display: block; aspect-ratio: 16 / 9; background: var(--band); border-bottom: 3px solid var(--edge); position: relative; overflow: hidden; }
+.vcard .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.vcard .thumb .kind { position: absolute; left: 0; top: 0; background: var(--band); color: var(--on-band); padding: 5px 10px; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.vcard .body { padding: 18px 20px 22px; display: grid; gap: 8px; align-content: start; flex: 1; }
+.vcard h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 1.1875rem; line-height: 1.15; }
+.vcard p { color: var(--ink-soft); font-size: .9688rem; }
+.vcard .go { font-weight: 700; margin-top: 4px; }
+.live { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+@media (max-width: 760px) { .live { grid-template-columns: minmax(0, 1fr); } }
+.svc .tag { justify-self: start; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; background: var(--sun); color: var(--on-sun); padding: 3px 8px; }
+.ev-flyer { display: block; border-bottom: 3px solid var(--edge); }
+.ev-flyer img { display: block; width: 100%; height: auto; }
+.todo { margin-top: 4px; }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Grace Community Church, home">
+      <span class="emblem" aria-hidden="true"></span>
+      <span class="wordmark" aria-hidden="true"></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="bars" aria-hidden="true"></span><span id="nav-toggle-text">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <!-- Nav items are in MOBILE order; .d-1 … .d-7 set the desktop order, .m-only items show on mobile only -->
+      <ul>
+        <li class="m-only"><a href="/visit#times">Service times</a></li>
+        <li class="d-5"><a href="/watch">Watch online</a></li>
+        <li class="d-4"><a href="/visit">Visit</a></li>
+        <li class="m-only"><a href="/visit#where" data-dir>Get directions</a></li>
+        <li class="m-only"><a href="/visit#expect">What to expect</a></li>
+        <li class="d-1"><a href="/about" aria-current="page">About<span class="m-txt"> Grace</span></a></li>
+        <li class="d-3"><a href="/events">Events</a></li>
+        <li class="d-2"><a href="/#serve">Ways to serve</a></li>
+        <li class="soc-li d-6"><div class="soc-row"><div class="social">
+          <a href="https://www.facebook.com/gracecommunityphilly/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://www.instagram.com/gracecommunityphilly/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.400 6.600h.01"/></svg></a>
+          <a href="https://www.youtube.com/@GraceCommunityPhilly" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.200v5.600l5-2.800z"/></svg></a>
+        </div><a class="btn quiet bs-cta" href="/#bible-study">Bible study</a></div></li>
+        <li class="give-li d-7"><a class="btn" href="/give">Give</a></li>
+        <li class="m-only"><a href="/wedding-officiant">Weddings</a></li>
+        <li class="m-only"><a href="/funerals">Funerals</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<header class="page-hero ip-hero">
+  <nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">About Grace</li></ol></nav>
+  <div class="wrap">
+    <p class="eyebrow">About Grace Community Church</p>
+    <h1>We love God. We love people. We do <span class="hl">good.</span></h1>
+    <p class="lede">Grace Community Church is a Christian Methodist Episcopal (CME) congregation in South Philadelphia. We worship every Sunday at 12:00&nbsp;PM at Old Pine Community Center, and online on Facebook Live and YouTube.</p>
+    <div class="actions">
+      <a class="btn" href="/visit">Plan your visit</a>
+      <a class="btn quiet" href="/watch">Watch online</a>
+    </div>
+  </div>
+</header>
+
+<!-- WHO WE ARE -->
+<section class="section first-sec" id="who" aria-labelledby="who-h">
+  <div class="wrap two-col">
+    <div class="prose">
+      <p class="label">Who we are</p>
+      <h2 id="who-h" class="bio-h">A church family for South Philadelphia</h2>
+      <p>Grace is a multi-generational church with a heart for our neighborhood. We gather to worship, to study the Bible together and to put our faith to work in the streets around us.</p>
+      <p>Everything we do comes back to three commitments. They are on every bulletin, every flyer and the front of this website, because they describe who we want to be.</p>
+    </div>
+    <ul class="ticks" style="align-self:center">
+      <li><b>We love God.</b>Sunday worship is the heart of our week, and Wednesday Bible study keeps us growing in the Word.</li>
+      <li><b>We love people.</b>Whether you are exploring faith for the first time, looking for a place to belong or ready to go deeper, there is a place for you here.</li>
+      <li><b>We do good.</b>Clothing and coat drives, holiday meals and a Christmas toy giveaway: we serve our neighbors alongside partner churches, businesses and community groups.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="section tint" id="story" aria-labelledby="story-h">
+  <div class="wrap two-col">
+    <div class="prose">
+      <p class="label">Our story</p>
+      <h2 id="story-h" class="bio-h">A new season</h2>
+      <p>In the fall of 2026, Grace stepped into a new chapter. While we prepared to launch in a new home, partner churches across Philadelphia opened their doors to us, and on November&nbsp;1 we held our official launch service.</p>
+      <p>Since November, we have gathered every Sunday at Old Pine Community Center at 4th and Lombard. In our first month there, we served our community at three Thanksgiving events with seven partner churches, ministries and businesses.</p>
+    </div>
+    <ol class="timeline" aria-label="Grace Community Church in 2026">
+      <li><span class="d">Oct 11 &amp; 18</span><p>Worship at Mother Bethel AME Church, 419 S 6th St</p></li>
+      <li><span class="d">Oct 25</span><p>Worship at Mt. Zion United Methodist Church, 1530 N 11th St</p></li>
+      <li><span class="d">Nov 1</span><p>Official launch service and Friendsgiving meal at Resurrection Community Church, 6200 Dicks Ave, with guest preacher Rev. Mason Isaiah Bland</p></li>
+      <li><span class="d">Nov 8</span><p>Worship together with People’s Baptist Church, 5039 Baltimore Ave</p></li>
+      <li><span class="d">Since Nov</span><p>Every Sunday at 12:00&nbsp;PM at Old Pine Community Center, 401 Lombard St</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CME -->
+<section class="band section" id="cme" aria-labelledby="cme-h">
+  <div class="wrap two-col">
+    <div class="section-head" style="margin-bottom:0">
+      <h2 id="cme-h">What “CME” means</h2>
+      <p>Grace belongs to the Christian Methodist Episcopal Church, part of the worldwide Methodist family.</p>
+    </div>
+    <div class="prose">
+      <p>The CME Church was organized in 1870 in Jackson, Tennessee, by Black Methodists who had been members of the Methodist Episcopal Church, South, and wanted a church of their own. It was first named the Colored Methodist Episcopal Church and took the name Christian Methodist Episcopal Church in 1954.</p>
+      <p>Like our sister churches, the African Methodist Episcopal (AME), AME Zion and United Methodist churches, the CME Church traces its roots to John Wesley and the Methodist movement. “Episcopal” means the church is led by bishops.</p>
+      <p>Want to go deeper? Our Wednesday Bible study, <a href="/watch#bible-study">Methodism&nbsp;101</a>, walks through the whole story.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BELIEFS -->
+<section class="section" id="believe" aria-labelledby="believe-h">
+  <div class="wrap two-col">
+    <div class="prose">
+      <p class="label">What we believe</p>
+      <h2 id="believe-h" class="bio-h">The faith we share</h2>
+      <p>We hold the historic Christian faith, summed up in the Apostles’ Creed.</p>
+      <h3>How Methodists live it out</h3>
+      <ul class="ticks">
+        <li><b>Grace at every step.</b>God’s grace goes before us, forgives us and grows us. That is why our church is called Grace.</li>
+        <li><b>Three simple rules.</b>John Wesley taught his followers to do no harm, do good and stay in love with God. “We do good” comes straight from that.</li>
+        <li><b>Scripture first.</b>We read the Bible in conversation with Christian tradition, careful thought and lived experience, sometimes called the Wesleyan Quadrilateral.</li>
+      </ul>
+    </div>
+    <div class="creedbox">
+      <p class="label" style="font-family:var(--body);font-size:.875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)">The Apostles’ Creed</p>
+      <p>I believe in God the Father Almighty, maker of heaven and earth;</p>
+      <p>And in Jesus Christ his only Son our Lord: who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, dead, and buried; the third day he rose from the dead; he ascended into heaven, and sitteth at the right hand of God the Father Almighty; from thence he shall come to judge the quick and the dead.</p>
+      <p>I believe in the Holy Spirit, the holy catholic<sup>*</sup> church, the communion of saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen.</p>
+      <p style="font-family:var(--body);font-size:.875rem;color:var(--ink-soft)"><sup>*</sup>“catholic” means universal: the whole Church of Jesus Christ.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PASTOR -->
+<section class="section tint" id="pastor" aria-labelledby="pastor-h">
+  <div class="wrap bio">
+    <div class="photo-slot"><img src="/images/pastor.jpg?v=2026-11-10" width="720" height="900" alt="Rev. Dr. Arian B. Harris, pastor of Grace Community Church" loading="eager" decoding="async"></div>
+    <div class="prose">
+      <p class="label">Our pastor</p>
+      <h2 id="pastor-h" class="bio-h">Rev. Dr. Arian B. Harris</h2>
+      <p>Rev. Dr. Arian B. Harris is the pastor of Grace Community Church. He preaches on Sundays and teaches Wednesday night Bible study, most recently Faith:&nbsp;101 and Methodism&nbsp;101.</p>
+      <p>For more than 20 years, he has stood beside Philadelphia families at life’s biggest moments, officiating <a href="/wedding-officiant">weddings</a> and leading <a href="/funerals">funeral and memorial services</a> with warmth and care.</p>
+      <blockquote style="margin:6px 0 0;padding-left:16px;border-left:4px solid var(--sun);font-family:var(--serif);font-size:1.0625rem;max-width:58ch">“So come along, and we will make sure that all goes well for you.” <cite style="font-style:normal;font-family:var(--body);font-size:.875rem;color:var(--ink-soft)">(Numbers 10:29 CEV), the verse guiding our new season</cite></blockquote>
+      <div class="actions" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:6px">
+        <a class="btn" href="/contact?reason=pastor">Talk with the pastor</a>
+        <a class="btn quiet" href="/watch">Watch a sermon</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="band section" id="join" aria-labelledby="join-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="join-h">Come as a guest. Stay as family.</h2>
+      <p>Sunday worship is at 12:00&nbsp;PM at Old Pine Community Center, 401&nbsp;Lombard&nbsp;St, Philadelphia, PA&nbsp;19147.</p>
+    </div>
+    <div class="actions" style="display:flex;flex-wrap:wrap;gap:14px">
+      <a class="btn" href="/visit">Plan your visit</a>
+      <a class="btn quiet" href="/events">See upcoming events</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="lockup" role="img" aria-label="Grace Community Church"></span>
+        <p>We love God. We love people. We do good.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/gracecommunityphilly/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://www.instagram.com/gracecommunityphilly/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.400 6.600h.01"/></svg></a>
+          <a href="https://www.youtube.com/@GraceCommunityPhilly" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.200v5.600l5-2.800z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <dl class="contact">
+          <div><dt>Office address</dt><dd>1727 Snyder Ave, Philadelphia, PA&nbsp;19145</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+12154879022">(215) 487-9022</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@gracecommunityphilly.org">info@gracecommunityphilly.org</a></dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2>Find your way</h2>
+        <ul class="foot-links">
+          <li><a href="/about">About Grace</a></li>
+          <li><a href="/visit">Plan your visit</a></li>
+          <li><a href="/watch">Watch online</a></li>
+          <li><a href="/events">Events</a></li>
+          <li><a href="/#serve">Ways to serve</a></li>
+          <li><a href="/wedding-officiant">Wedding officiant</a></li>
+          <li><a href="/funerals">Funeral services</a></li>
+          <li><a href="/give">Give</a></li>
+          <li><a href="/graceonwheels">Grace on Wheels</a></li>
+          <li><a href="/contact">Contact us</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Map: the script swaps in this Sunday's place (from SITE.meetingPlaces) and embeds a Google map -->
+    <h2 class="map-h" id="map-h">Where we meet this Sunday</h2>
+    <div class="foot-map" id="map">
+      <a class="map-link" id="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Old+Pine+Community+Center%2C+401+Lombard+St%2C+Philadelphia%2C+PA+19147" target="_blank" rel="noopener">
+        <span class="map-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.5a7 7 0 0 1 14 0c0 5.400-7 11.500-7 11.500z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <span><b id="map-place">Old Pine Community Center, 401&nbsp;Lombard&nbsp;St, Philadelphia, PA&nbsp;19147</b><i><span id="map-when">Every Sunday</span>&nbsp;· Open in Google Maps<span class="sr-only"> (opens in a new tab)</span></i></span>
+        </span>
+      </a>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Grace Community Church</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v=20261128"></script>
+</body>
+</html>
