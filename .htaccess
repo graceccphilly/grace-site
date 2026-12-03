@@ -21,7 +21,7 @@ Options -Indexes
 ErrorDocument 404 /404.html
 
 # Old copies and working files are never served: *_old, *.html_old, "name copy.jpg", backups
-<FilesMatch "(_old(\..*)?|\.html_.*|\scopy\..*|\.bak|\.orig|~|\.DS_Store)$">
+<FilesMatch "(_old(\..*)?|\.html_.*|\scopy\..*|\.bak(-.*)?|\.orig|~|\.DS_Store)$">
   Require all denied
 </FilesMatch>
 
