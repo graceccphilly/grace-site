@@ -469,6 +469,9 @@ footer .map-h { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 40px; }
 .live-acts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .live-acts .btn { width: 100%; justify-content: center; text-align: center; }
 .live .box .btn:not(.line) { box-shadow: none; }
+
+/* v5: the hero's button-row margin was leaking into the service-times bar */
+.strip-in .cell.acts { margin-top: 0; }
 </style>
 </head>
 <body>
