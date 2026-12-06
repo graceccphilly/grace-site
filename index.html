@@ -474,7 +474,8 @@ footer .map-h { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 40px; }
 .strip-in .cell.acts { margin-top: 0; }
 
 /* v5: logo as the fifth slide */
-.slider .slide-logo { background: var(--sun); display: grid; place-items: center; }
+.slider .slide-logo { background: transparent; display: grid; place-items: center; }
+.slider.hp { background: transparent; }
 .slider:has(.slide-logo.is-on) .sl-dots button[aria-current="true"] { background: var(--ink); border-color: var(--ink); }
 .slider .slide-logo img { width: 66%; height: auto; max-height: 72%; object-fit: contain; object-position: center; }
 </style>
@@ -524,7 +525,7 @@ footer .map-h { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 40px; }
           <figure class="slide" aria-roledescription="slide" aria-label="2 of 5"><picture><source type="image/webp" srcset="/images/hero-food.webp"><img src="/images/hero-food.jpg" width="1200" height="900" alt="A volunteer in gloves holds a plate of chicken and macaroni and cheese at a Grace food distribution" loading="lazy"></picture></figure>
           <figure class="slide" aria-roledescription="slide" aria-label="3 of 5"><picture><source type="image/webp" srcset="/images/pastor-720.webp"><img src="/images/pastor.jpg" width="720" height="900" alt="Rev. Arian Harris preaching on a Sunday at Grace" loading="lazy"></picture></figure>
           <figure class="slide" aria-roledescription="slide" aria-label="4 of 5"><picture><source type="image/webp" srcset="/images/hero-singing.webp"><img src="/images/hero-singing.jpg" width="1200" height="900" alt="A vocalist sings during Sunday worship at Grace" loading="lazy"></picture></figure>
-          <figure class="slide slide-logo" aria-roledescription="slide" aria-label="5 of 5"><img src="/images/logo/lockup.svg" width="2587" height="1479" alt="Grace Community Church logo" loading="lazy"></figure>
+          <figure class="slide slide-logo" aria-roledescription="slide" aria-label="5 of 5"><img src="/images/logo/lockup.png" width="1294" height="740" alt="Grace Community Church logo" loading="lazy"></figure>
         </div>
         <button class="sl-arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="sl-arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
