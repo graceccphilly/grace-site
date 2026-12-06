@@ -24,40 +24,31 @@
 <link rel="preload" href="/assets/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=20261203">
+<link rel="stylesheet" href="/assets/chrome.css?v=20261206">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 
 <!-- ===== HEADER + MAIN NAVIGATION (the same as the home page; links go back to its sections) ===== -->
-<header class="site-header" id="top">
+<header class="top gc-h">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Grace Community Church, home">
-      <span class="emblem" aria-hidden="true"></span>
-      <span class="wordmark" aria-hidden="true"></span>
-    </a>
-    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      <span class="bars" aria-hidden="true"></span><span id="nav-toggle-text">Menu</span>
-    </button>
-    <nav class="site-nav" id="site-nav" aria-label="Main">
-      <!-- Nav items are in MOBILE order; .d-1 … .d-7 set the desktop order, .m-only items show on mobile only -->
+    <a class="brand" href="/" aria-label="Grace Community Church, home"><img src="/images/logo-horizontal-cream.svg" alt="Grace Community Church" width="193" height="46"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.lastChild.textContent=o?'Close':'Menu';"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+    <nav class="nav" id="nav" aria-label="Main">
       <ul>
-        <li class="m-only"><a href="/visit#times">Service times</a></li>
-        <li class="d-5"><a href="/watch">Watch online</a></li>
-        <li class="d-4"><a href="/visit">Visit</a></li>
-        <li class="m-only"><a href="/visit#where" data-dir>Get directions</a></li>
-        <li class="m-only"><a href="/visit#expect">What to expect</a></li>
-        <li class="d-1"><a href="/about">About<span class="m-txt"> Grace</span></a></li>
-        <li class="d-3"><a href="/events">Events</a></li>
-        <li class="d-2"><a href="/#serve">Ways to serve</a></li>
-        <li class="soc-li d-6"><div class="soc-row"><div class="social">
-          <a href="https://www.facebook.com/gracecommunityphilly/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-          <a href="https://www.instagram.com/gracecommunityphilly/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.400 6.600h.01"/></svg></a>
-          <a href="https://www.youtube.com/@GraceCommunityPhilly" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.200v5.600l5-2.800z"/></svg></a>
-        </div><a class="btn quiet bs-cta" href="/#bible-study">Bible study</a></div></li>
-        <li class="give-li d-7"><a class="btn" href="/give">Give</a></li>
-        <li class="m-only"><a href="/wedding-officiant">Weddings</a></li>
-        <li class="m-only"><a href="/funerals">Funerals</a></li>
+        <li class="m"><a href="/visit#times">Service Times</a></li>
+        <li class="d5"><a href="/watch">Watch Online</a></li>
+        <li class="d4"><a href="/visit">Visit</a></li>
+        <li class="m"><a href="/visit#where">Get Directions</a></li>
+        <li class="m"><a href="/visit#expect">What to Expect</a></li>
+        <li class="d1"><a href="/about">About<span class="mt"> Grace</span></a></li>
+        <li class="d3"><a href="/events">Events</a></li>
+        <li class="d2"><a href="/#give">Ways to Serve</a></li>
+        <li class="d6 soc"><a href="https://www.facebook.com/gracecommunityphilly/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4h8v4h-4v3h4v4h-4v7h-4v-7H7v-4h3z"/></svg></a><a href="https://www.instagram.com/gracecommunityphilly/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 3h18v18H3zm4 4v10h10V7zm3 3h4v4h-4zm6-5h2v2h-2z"/></svg></a><a href="https://www.youtube.com/@GraceCommunityPhilly" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M2 5h20v14H2zm8 4v6l5-3z"/></svg></a><a class="bs" href="/watch#bible-study">Bible Study</a></li>
+        <li class="d7"><a class="btn" href="/give">Give</a></li>
+        <li class="m"><a href="/wedding-officiant">Weddings</a></li>
+        <li class="m"><a href="/funerals">Funerals</a></li>
       </ul>
     </nav>
   </div>
@@ -165,58 +156,60 @@
 </main>
 
 <!-- ===== [11] FOOTER: logo, contact, quick links, map ===== -->
-<footer class="band site-footer">
+<footer class="gc-f">
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <span class="lockup" role="img" aria-label="Grace Community Church"></span>
-        <p>We love God. We love people. We do good.</p>
-        <div class="social">
-          <a href="https://www.facebook.com/gracecommunityphilly/" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-          <a href="https://www.instagram.com/gracecommunityphilly/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.400 6.600h.01"/></svg></a>
-          <a href="https://www.youtube.com/@GraceCommunityPhilly" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.200v5.600l5-2.800z"/></svg></a>
-        </div>
+    <div class="ft-top">
+      <a class="ft-logo" href="/" aria-label="Grace Community Church, home"><img src="/images/logo-horizontal-cream.svg" alt="Grace Community Church" width="232" height="55"></a>
+      <div class="ft-social">
+        <p class="ft-handle">@gracecommunityphilly</p>
+        <div class="ft-icons"><a href="https://www.facebook.com/gracecommunityphilly/" aria-label="Grace on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4h8v4h-4v3h4v4h-4v7h-4v-7H7v-4h3z"/></svg></a><a href="https://www.instagram.com/gracecommunityphilly/" aria-label="Grace on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 3h18v18H3zm4 4v10h10V7zm3 3h4v4h-4zm6-5h2v2h-2z"/></svg></a><a href="https://www.youtube.com/@GraceCommunityPhilly" aria-label="Grace on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M2 5h20v14H2zm8 4v6l5-3z"/></svg></a></div>
       </div>
-      <div>
-        <h2>Contact</h2>
-        <dl class="contact">
-          <div><dt>Office address</dt><dd>1727 Snyder Ave, Philadelphia, PA&nbsp;19145</dd></div>
-          <div><dt>Phone</dt><dd><a href="tel:+12154879022">(215) 487-9022</a></dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:info@gracecommunityphilly.org">info@gracecommunityphilly.org</a></dd></div>
-        </dl>
+    </div>
+    <div class="ft-cols">
+      <div class="ft-col">
+        <h2 class="ft-h">Worship With Us</h2>
+        <p class="ft-big">Sundays 12:00 PM</p>
+        <p>Old Pine Community Center<br>401 Lombard St, Philadelphia</p>
+        <p class="ft-big ft-gap">Wednesdays 7:00 PM</p>
+        <p>Bible Study on Zoom and Facebook Live</p>
       </div>
-      <div>
-        <h2>Find your way</h2>
-        <ul class="foot-links">
-          <li><a href="/about">About Grace</a></li>
-          <li><a href="/visit">Plan your visit</a></li>
-          <li><a href="/watch">Watch online</a></li>
+      <div class="ft-col">
+        <h2 class="ft-h">Contact</h2>
+        <p class="ft-big"><a href="tel:+12154879022">(215) 487-9022</a></p>
+        <p><a href="mailto:info@gracecommunityphilly.org">info@gracecommunityphilly.org</a></p>
+        <p class="ft-gap">Church Office<br>1727 Snyder Ave, Philadelphia, PA 19145</p>
+      </div>
+      <nav class="ft-col ft-menu" aria-label="Footer">
+        <h2 class="ft-h">Menu</h2>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/visit">Visit</a></li>
           <li><a href="/events">Events</a></li>
-          <li><a href="/#serve">Ways to serve</a></li>
-          <li><a href="/wedding-officiant">Wedding officiant</a></li>
-          <li><a href="/funerals">Funeral services</a></li>
-          <li><a href="/give">Give</a></li>
+          <li><a href="/watch">Watch Online</a></li>
+          <li><a href="/serve">Ways to Serve</a></li>
+          <li><a href="/watch#bible-study">Bible Study</a></li>
+          <li><a href="/wedding-officiant">Weddings</a></li>
+          <li><a href="/funerals">Funerals</a></li>
           <li><a href="/graceonwheels">Grace on Wheels</a></li>
-          <li><a href="/contact">Contact us</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a class="ft-give" href="/give">Give</a></li>
         </ul>
-      </div>
+      </nav>
     </div>
-    <!-- Map: the script swaps in this Sunday's place (from SITE.meetingPlaces) and embeds a Google map -->
-    <h2 class="map-h" id="map-h">Where we meet this Sunday</h2>
-    <div class="foot-map" id="map">
-      <a class="map-link" id="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Old+Pine+Community+Center%2C+401+Lombard+St%2C+Philadelphia%2C+PA+19147" target="_blank" rel="noopener">
-        <span class="map-card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.5a7 7 0 0 1 14 0c0 5.400-7 11.500-7 11.500z"/><circle cx="12" cy="10" r="2.6"/></svg>
-          <span><b id="map-place">Old Pine Community Center, 401&nbsp;Lombard&nbsp;St, Philadelphia, PA&nbsp;19147</b><i><span id="map-when">Every Sunday</span>&nbsp;· Open in Google Maps<span class="sr-only"> (opens in a new tab)</span></i></span>
-        </span>
-      </a>
+    <h2 class="map-h">Where We Meet This Sunday</h2>
+    <div class="foot-map">
+      <iframe src="https://maps.google.com/maps?q=Old%20Pine%20Community%20Center%2C%20401%20Lombard%20St%2C%20Philadelphia%2C%20PA%2019147&amp;output=embed" title="Google Map showing Old Pine Community Center, 401 Lombard St" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=Old+Pine+Community+Center%2C+401+Lombard+St%2C+Philadelphia%2C+PA+19147"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.5a7 7 0 0 1 14 0c0 5.4-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.6"/></svg><span><b>Old Pine Community Center, 401 Lombard St</b><i>Every Sunday · Open in Google Maps</i></span></a>
     </div>
-    <div class="foot-base">
-      <span>© <span id="year">2026</span> Grace Community Church</span>
-      <a href="#top">Back to top</a>
-    </div>
+    <div class="ft-bottom"><p>© 2026 Grace Community Church, a Christian Methodist Episcopal Church</p><p><a href="/contact">Contact</a> · <a href="/give">Give</a> · <a href="/sitemap.xml">Sitemap</a></p></div>
   </div>
 </footer>
+<nav class="bar gc-b" aria-label="Quick actions">
+  <a href="/visit"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Visit</a>
+  <a href="/watch"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5v5l4-2.5z"/></svg>Watch</a>
+  <a href="sms:+12154879022"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Text us</a>
+  <a class="y" href="/give"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Give</a>
+</nav>
 <!-- ===== /[11] END FOOTER ===== -->
 
 <script src="/assets/site.js?v=20261203"></script>

@@ -472,6 +472,11 @@ footer .map-h { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 40px; }
 
 /* v5: the hero's button-row margin was leaking into the service-times bar */
 .strip-in .cell.acts { margin-top: 0; }
+
+/* v5: logo as the fifth slide */
+.slider .slide-logo { background: var(--sun); display: grid; place-items: center; }
+.slider:has(.slide-logo.is-on) .sl-dots button[aria-current="true"] { background: var(--ink); border-color: var(--ink); }
+.slider .slide-logo img { width: 66%; height: auto; max-height: 72%; object-fit: contain; object-position: center; }
 </style>
 </head>
 <body>
@@ -515,15 +520,16 @@ footer .map-h { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 40px; }
     <div class="hero-photo">
       <div class="hp slider" role="region" aria-roledescription="carousel" aria-label="Life at Grace">
         <div class="slides">
-          <figure class="slide is-on" aria-roledescription="slide" aria-label="1 of 4"><picture><source type="image/webp" srcset="/images/hero-fellowship.webp"><img src="/images/hero-fellowship.jpg" width="1200" height="900" alt="Three members of Grace smiling with arms around each other on a South Philadelphia street at night" fetchpriority="high"></picture></figure>
-          <figure class="slide" aria-roledescription="slide" aria-label="2 of 4"><picture><source type="image/webp" srcset="/images/hero-food.webp"><img src="/images/hero-food.jpg" width="1200" height="900" alt="A volunteer in gloves holds a plate of chicken and macaroni and cheese at a Grace food distribution" loading="lazy"></picture></figure>
-          <figure class="slide" aria-roledescription="slide" aria-label="3 of 4"><picture><source type="image/webp" srcset="/images/pastor-720.webp"><img src="/images/pastor.jpg" width="720" height="900" alt="Rev. Arian Harris preaching on a Sunday at Grace" loading="lazy"></picture></figure>
-          <figure class="slide" aria-roledescription="slide" aria-label="4 of 4"><picture><source type="image/webp" srcset="/images/hero-singing.webp"><img src="/images/hero-singing.jpg" width="1200" height="900" alt="A vocalist sings during Sunday worship at Grace" loading="lazy"></picture></figure>
+          <figure class="slide is-on" aria-roledescription="slide" aria-label="1 of 5"><picture><source type="image/webp" srcset="/images/hero-fellowship.webp"><img src="/images/hero-fellowship.jpg" width="1200" height="900" alt="Three members of Grace smiling with arms around each other on a South Philadelphia street at night" fetchpriority="high"></picture></figure>
+          <figure class="slide" aria-roledescription="slide" aria-label="2 of 5"><picture><source type="image/webp" srcset="/images/hero-food.webp"><img src="/images/hero-food.jpg" width="1200" height="900" alt="A volunteer in gloves holds a plate of chicken and macaroni and cheese at a Grace food distribution" loading="lazy"></picture></figure>
+          <figure class="slide" aria-roledescription="slide" aria-label="3 of 5"><picture><source type="image/webp" srcset="/images/pastor-720.webp"><img src="/images/pastor.jpg" width="720" height="900" alt="Rev. Arian Harris preaching on a Sunday at Grace" loading="lazy"></picture></figure>
+          <figure class="slide" aria-roledescription="slide" aria-label="4 of 5"><picture><source type="image/webp" srcset="/images/hero-singing.webp"><img src="/images/hero-singing.jpg" width="1200" height="900" alt="A vocalist sings during Sunday worship at Grace" loading="lazy"></picture></figure>
+          <figure class="slide slide-logo" aria-roledescription="slide" aria-label="5 of 5"><img src="/images/logo/lockup.svg" width="2587" height="1479" alt="Grace Community Church logo" loading="lazy"></figure>
         </div>
         <button class="sl-arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="sl-arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         <div class="sl-dots" role="group" aria-label="Choose a photo">
-          <button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button><button type="button" aria-label="Photo 4"></button>
+          <button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button><button type="button" aria-label="Photo 4"></button><button type="button" aria-label="Photo 5"></button>
         </div>
       </div>
 </div>
