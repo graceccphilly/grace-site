@@ -463,6 +463,12 @@ footer .map-h { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 40px; }
   .nav .btn { font-family: var(--body); font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; min-height: 40px; padding: 6px 16px; border: 3px solid var(--sun); box-shadow: none; }
   .nav .btn:hover { box-shadow: none; transform: none; }
 }
+
+/* v5: CTA alignment in the Watch section */
+.watch-cta { margin-top: 24px; }
+.live-acts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.live-acts .btn { width: 100%; justify-content: center; text-align: center; }
+.live .box .btn:not(.line) { box-shadow: none; }
 </style>
 </head>
 <body>
@@ -588,6 +594,7 @@ footer .map-h { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 40px; }
         <a class="vid" href="https://www.youtube.com/watch?v=PA3pZ2XXhvI"><img src="/images/sermon-2026-11-08-1280.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play the latest sermon</span></a>
         <h3>My, My, My</h3>
         <p class="meta">Psalm 23, preached by Rev. Arian Harris on November 8</p>
+        <div class="cta watch-cta"><a class="btn" href="/watch">Watch More Sermons</a><a class="btn line on-dark" href="https://www.youtube.com/@GraceCommunityPhilly">Subscribe on YouTube</a></div>
       </div>
       <div class="live">
         <div class="box live-box"><p class="live-status" data-live-status><span class="dot" aria-hidden="true"></span><span class="txt">Next live: Sunday at 12:00 PM</span></p><h3>Live Every Sunday</h3><p class="t">12:00 PM</p><p>Worship with us from anywhere on Facebook Live or YouTube.</p>
@@ -598,7 +605,6 @@ footer .map-h { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-top: 40px; }
           <div class="fl"><a href="https://www.youtube.com/@GraceCommunityPhilly">YouTube</a><a href="https://www.facebook.com/gracecommunityphilly">Facebook</a><a href="https://www.instagram.com/gracecommunityphilly/">Instagram</a></div></div>
       </div>
     </div>
-    <div class="cta"><a class="btn" href="/watch">Watch More Sermons</a><a class="btn line on-dark" href="https://www.youtube.com/@GraceCommunityPhilly">Subscribe on YouTube</a></div>
   </div>
 </section>
 
